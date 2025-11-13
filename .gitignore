@@ -1,0 +1,19 @@
+# Carpetas del entorno Eclipse
+.settings/
+.project
+.classpath
+
+# Carpetas de compilación
+/build/
+/bin/
+
+# Archivos compilados
+*.class
+
+# Logs y archivos temporales
+*.log
+*.tmp
+
+# Configuraciones locales
+Servers/
+.metadata/

@@ -1,0 +1,34 @@
+@charset "UTF-8";
+.menuhorizontal{
+    width: 100px;
+    position: relative;
+    border-radius: 15px;
+}
+.menuhorizontal:hover .menuvertical{
+    clip-path: circle(100% at 50% 50%);
+    transition: 3s;
+}
+.menuhorizontal img{
+    width: 20px;
+    border-radius: 30%;
+}
+.menuvertical{
+    padding: 0%;
+    margin:0%;
+    background-color: black;
+    width: 150px;
+    list-style-type: none;
+    position: absolute;
+    top: 100%;
+    right: 0%;
+    left: 0%;
+    clip-path: circle(0% at 50% 0%);
+    transition: 3s;
+    border-radius: 15px;
+    border: solid 2px black;
+    display: grid;
+    gap: 3px;
+}
+.menuvertical a:hover {
+	color: #d4d7a9;
+}
